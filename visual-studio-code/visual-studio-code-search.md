@@ -1,14 +1,23 @@
 # Visual Studio Code Search
 
-- `⌘↩`: Open Search Editor
-- `⇧F4` / `F4`: Previous / next search result
-- `⌘↑` / `⌘↓`: Next / previous search field (also moves to, and through, search results)
-- `⌘K M`: Change language mode
-- `⌥⌘R`: Toggle regular expressions
+Bindings that work everywhere.
+
+- `⇧⌘F`: Project-wide search
 - `⇧⌘E`: Clear search results (by switching to the explorer)
-- `⇧⌘F`: Toggle search details (e.g., `Files to include`)
+- `⇧F4` / `F4`: Previous / next search result
+
+## Search
+
+Bindings that work with the search field active.
+
+- `⇧⌘J`: Toggle search details (e.g., `Files to include`)
+- `⌘↑` / `⌘↓`: Next / previous search field (also moves to, and through, search results)
+- `⌥⌘R`: Toggle regular expressions
+- `⌘↩`: Open Search Editor
 
 ## Search Editor
+
+Bindings that work in the Search Editor.
 
 - `⎋`: Focus search box
 - `⌥-` / `⌥=`: Decrease / increase the amount of context.
