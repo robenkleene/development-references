@@ -35,3 +35,7 @@ Bindings that work in the Search Editor.
 
 - `⌥↩`: Enter multiple cursors for each search match (if this isn't working, it's usually because the search isn't setup correctly, it's a good practice to use `⌥E` then `⌥G` to check that it iterates through the expected matches).
 - To limit the matches just to the current selection, toggle on `Find in selection` (`⌥⌘L`).
+
+## Workspace
+
+If multiple workspaces are included, to only search one use `files to include`) (show search details with `⇧⌘J`), and specifying `./<root-directory-of-project-to-search>/**`
