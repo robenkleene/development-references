@@ -105,3 +105,4 @@ There does not appear to be a way to open a file from Quick Open in a horizontal
 - `⌘K F` (`File > Close Folder`): Close folder in workspace (e.g., if there's only one open folder this will result in an empty document)
 - To open the directory of the current file, just use `⌘O`, which will default to the directory of the current file (although this will close all the other open files)
 - To add multiple directories to a single workspace, choose `File > Add Folder to Workspace...`
+- Workspaces can be saved as a `.code-workspace` with `File > Save Workspace As...`
