@@ -4,6 +4,7 @@
 
 - `Remote-SSH: Connect to Host...`: Connect with new window
 - `Remote-SSH: Connect Current Window to Host...`: Connect with current window
+- `File > Duplicate Workspace`: New window connected to the same server
 
 ## Shell
 
