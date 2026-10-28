@@ -3,7 +3,7 @@
 - `⇧⌘T`: Show tab bar (with the tab bar visible, tabs can be dragged to merge them into one window, better to just make another tab to show the tab bar and then drag, just like in Safari)
 - `⌘↑`: Go to previous prompt
 - `^L`: Equivalent to clear
-- `⌘-double-click`: Open URL
+- `⌘-double-click`, `⌃-click`: Open URL
 
 ## Mouse
 
