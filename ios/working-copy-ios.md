@@ -1,5 +1,9 @@
 # Working Copy
 
+## Auto-Sync
+
+- `Repository > Auto-Sync:` Automatically syncs changes
+
 ## Conflicts
 
 - Resolve conflicts using the tab bar tabs (e.g., `Content`)
