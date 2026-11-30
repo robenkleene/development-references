@@ -2,6 +2,7 @@
 
 - `⌘↑` / `⌘↓`: Previous / next prompt
 - `⌘PageUp` / `⌘PageDown`: Page up / down
+- `Window > Return To Default Size`: Return to default window size
 
 ## Splits
 
